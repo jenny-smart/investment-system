@@ -1,5 +1,5 @@
 {
-  "更新時間": "2026-11-29 05:31",
+  "更新時間": "2026-11-30 05:31",
   "夜盤": {
     "夜盤日期": "2026-11-30",
     "日盤日期": "2026-11-27",
@@ -81,10 +81,10 @@
     {
       "名稱": "美元/台幣",
       "代號": "TWD=X",
-      "收盤": 32.91790008544922,
-      "漲跌": -0.2710990905761719,
-      "漲跌幅": -0.008168341839364794,
-      "日期": "2026-11-27"
+      "收盤": 32.979000091552734,
+      "漲跌": 0.061100006103515625,
+      "漲跌幅": 0.001856133165995112,
+      "日期": "2026-11-29"
     },
     {
       "名稱": "加權指數",
@@ -108,65 +108,16 @@
     "預估漲跌幅": -0.0053349592256687756,
     "加權指數前收": 39308.078125,
     "預估開盤": 39098.37113096372,
-    "台積電ADR溢價": 0.06708355005905298,
+    "台積電ADR溢價": 0.06906419922720519,
     "依據": [
       "夜盤收 39,153，較日盤收盤 -210 點（-0.53%）",
       "費半 +4.69%",
-      "台積電 ADR +3.21%，折合台股溢價 +6.7%",
+      "台積電 ADR +3.21%，折合台股溢價 +6.9%",
       "外資夜盤多空淨額 +1,211 口（偏多）"
     ],
     "說明": "預估開盤＝加權指數前收 ×（1＋夜盤近月較日盤收盤漲跌幅），只供參考。"
   },
-  "新聞": [
-    {
-      "標題": "美股強彈帶動美鋁漲逾3% 市場緊盯能源與冶煉成本",
-      "來源": "Yahoo股市",
-      "時間": "11/28 23:50",
-      "連結": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNQlVrVVIzRVVmTVlTOGxBcnhuVVpwMWM1RkpEX09Dbk52LVZBdHNPZ2dCRjRnRnFLUW10WUlvdXNUNFdzdm9uT0lsVC1JMTdubE9WdHMwQUxUSVV3TWIyOVd0aDRQNUtDcHRVNFNqYWRmMlQ0RHNnZTA5NXExeWRhOHVKeDl6aGEzT3ZqLXZWZWhNY0ZvaGQ0dnU3US1IQ0ZjU2tSbDBMM0dHUW1IU2FDSURodTM4cGdEQ3N1NzhWcEtGUUxMOERxMWdUWFZ6MmduanhTWGNscGV6X3U4c29HV0FyYzhiSHZKZnJSRUR5RVRWWHlUV3ZuXzNYYlp5M3JiQ29XNFpkV1FzYlAwR084cjROQ25pOU5YSXV4U3doZnhsM0YzWGo0cXBJQ0RiUkpDR3JnTGExOUtEY3gyQlNrUHFVOWxtZ0haZFcxcGJKRlJQLVRDc3NjZEpn?oc=5"
-    },
-    {
-      "標題": "AI股領軍美股強勢反攻- 日報",
-      "來源": "工商時報",
-      "時間": "11/29 03:00",
-      "連結": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcWJyZkZLYm1SLTZQUzBjWUctUWZMQ05YUHlINFBpbDhIREc4SmpzZ3lRT1lnZl9MTUhEaDNTV2F5QzlCbmpPWUU1OW1QclN0d2J4emVoMVNmZ2szTFVj?oc=5"
-    },
-    {
-      "標題": "美股迎反彈行情 霍尼韋爾盤中漲1.5%聚焦航太與自動化訂單",
-      "來源": "商傳媒",
-      "時間": "11/29 03:48",
-      "連結": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbjdZS0JESnQ0cWRLazUwVGtNODY3ZlFSdGVMVWtseTNyZnFsTWhjWllMMFlJV3FPcVlLdHpfUDltdTBocGYyNkxwMnlGU0tEanhVNmhsZVAxeUxZcUI0VEx4cFdXcEZMQ19CUFNNamw5SHlPSlNiUTlEMzZWM0x4QzlOa1Q5Sy1hSmEtTjJnZnRtQ0luc3c4OWhKVUM5T3Rrb19CMXFOcnFZbzBNYnZ2WHF6c3I3dG9ld3RoQjk3ZkgzRWNFdzdZNm45TTl6cWJ4RUV6OUplTzNXMUdTbDBGRHBUOWRJSDh3ZUU5UkxMS0p5NUJoZHloZEhKVjU1cXN6SVVRTEhPSlFCUkFReDRvcFIwUnJsQmNoQ3JrWld1MkxIQUJ6OVRpNkprYjNRR2xZOGJPVDgzNlRSaUFlTXZZNkVTanAyV3hSWThBeEZaZHVXdVdSai0tWURQb1c1VWJiX0hUZTlVVmVTWk53MEl6ZkVHMFo0R0tPQ2RSSktJLU10ZmhwUWZHb05nZw?oc=5"
-    },
-    {
-      "標題": "台股 ETF 正向槓桿表現帶勁 群益臺灣加權正2周漲20.2%",
-      "來源": "經濟日報",
-      "時間": "11/29 01:03",
-      "連結": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81dllWc0djZ2Q4WVNUQkEyV3l5NmkwYWNNX2hoWER6amIwd0ZaWktXengtSndDcFhKa1kwblNDTk9FVFJaSUJnSV9fYUUzemJhaUZvQU5xRGZmZ9IBX0FVX3lxTE9NbDA0d3VhcV85OW5OMHBPa1Q1eVBwLVhYSTVKNzBDd1c2a0dTV2VIV3I2M0ZiajV4OVNrQk53VmhOaVppOXZrQlBMY05nb3lGWWZnSHcwOEt6UzBBR25R?oc=5"
-    },
-    {
-      "標題": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
-      "來源": "鉅亨網",
-      "時間": "11/28 22:10",
-      "連結": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UUU5mQnpEUkFjUnUwYkotU1lTWU5YSWhoUHQ4R1VNVnkyLWd1ZDItdnhFUXh2Vy1TQ2I3OTFuZWJNVjFQZEJLWHlIRQ?oc=5"
-    },
-    {
-      "標題": "2330 台積電 - 【美股AI大反攻，台指期夜盤卻收跌？下週一開盤劇本一次看！】 - 股市爆料同學會",
-      "來源": "CMoney",
-      "時間": "11/28 09:13",
-      "連結": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YZ2phR0dDVGNVcGxvUU0zSGRhdThJVzgwZ3o3MXdWUEZQbkQtak5iVkpLOGlMaGdxMXEzbThQRllCZUV0NmpoTWVySXBWYXVDb2hieDY5cGk?oc=5"
-    },
-    {
-      "標題": "台股新增1檔處置股！「這檔傳產」近6日跌幅達3成遭「抓去關」",
-      "來源": "Yahoo股市",
-      "時間": "11/28 22:15",
-      "連結": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPNFpKdk9Mb2QyX016OS1NSWpzeXdqVjBRb0dibEZ1bk82V2lHNmVpTjB2UVB4NmtWZlRROUUySVFNQ2tTeGYwSXh1TFFpWEpiLWhDZnZveVI5NHRnUmJwUGNOODdHZFB6MVRFYlRBc0o4bkNmcHJ2Mm1TdkxGSlN6RWZ4aW5XZDVPTDRVMlM2T2lIUWpvbjNfSnlWUjNEakNLcjh1ZHc1NnNfa1RhcEsxU3hMV2JUZ3BPaWQ0LWJ3WC15d3duSmtXckhhNjFvQjJ3Y0JkcGhnemdKcFNHTVJhd0dTaVlSenVKWUQtM29vWGNJeENWckxkYmxKcmZtRzJfY2xCOURuUld5aXMyVUs1YnpMdkItREdWSkZ5cHhTZTVSd1hFX3Z5cFRHdHhHLTdQelVRcEZTeG12aGIyQWszS0hBZkJYMnJUYUlVdTlRcHBrVUJybzZHOGNrU1g4dndfaWhRclhWT1o1WW8?oc=5"
-    },
-    {
-      "標題": "美股陷修正科技股摔入熊市 輝達重挫38%成震央",
-      "來源": "商傳媒",
-      "時間": "11/28 23:23",
-      "連結": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPLW9uWjNKLU55MGd4UkFrU0hpYldqalhSY2g2ZWx1UWJ1OVpxOUtjYUFNWExZWVpOSUZrQU81SVpDaS14WVllTmJaYmdsTG1rUVVZbjhzZW45VTFYWFJyMTVwc2lFMFpJN1BnOXBHY0Jxd0pPRE5QZENaMkFVbjY3eTBIalZTNUNpOHBOTTEzU1BqSE1XbXhRNkpTaWI5eVJqX0tMelVSREd2b0kzYk5FVHBSZF9RV3EzZF9zMVprVC00cS1aTlhjWTJKaDgydlJjQmxJdXRaeVJrSUJnM1IzYW53U1BuMVVSTTNjQXRLQ0FEZjYwRkFIQmhqbWxXOGZqZWtiUFE3YmZOdEZucE8tRzBCTzROLWxTLXYxS0dpYUdNMUs4ckoyME13OEJkXzRLMDFSRklqTU1tS3E2OElBMDA4Mnlsblg5ZFZGbVhn?oc=5"
-    }
-  ],
+  "新聞": [],
   "熱門股": [
     {
       "排名": 1,
